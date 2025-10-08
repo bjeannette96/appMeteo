@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="titre">
+        <h1>METEO</h1>
+        <h5>avec OpenWeather</h5>
+    </div>
+
+    <div class="ecran">
+        <!-- <span class="info"> conteneur de texte  </span> -->
+
+    </div>
+
+    <form id="form">
+        <input type="text" id="lat" name="latitude" placeholder="Latitude">
+        <input type="text" id="lon" name="longitude" placeholder="Longitude">
+        <button type="submit" id="bouton">OK</button>
+    </form>
+
+    <script src="meteojs.js"></script>
+
+</body>
+
+</html>
+
+<!-- 
+ajouter un bout de code pour les erreurs en input 
+  (les lettres + vide + la localisation en mer (lat=0 lon=0 ????))
+
+  revoir la fonctionnalité de géocodage (besoin de précision) 
+
+  Faire une barre de recherche pour les villes/pays?  
+
+  niveau design ajouter des bulles pour chaque données météo
+  -->

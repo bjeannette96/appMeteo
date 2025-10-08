@@ -1,0 +1,145 @@
+body {
+    background-image: url('ciel.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(176, 223, 243);
+    font-family: 'Gabriola Normal', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    justify-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 15px 20px;
+
+}
+
+.titre {
+    margin-top: 0;
+
+}
+
+.titre h5 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 10;
+    font-size: 15px;
+
+    color: rgb(11, 11, 11);
+}
+
+.titre h1 {
+    color: #333;
+    font-size: 70px;
+    margin-bottom: 0px;
+    margin-top: 0;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: rgb(255, 255, 255);
+}
+
+.ecran {
+    width: 250px;
+    min-height: 300px;
+    opacity: 0.9;
+    border: 1px solid #9f9e9e;
+    border-radius: 30px;
+    margin: 5px 0;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+
+    background-color: #d2cccc;
+    color: rgb(14, 13, 13);
+
+    padding: 10px 20px;
+    box-shadow: inset 0 0 1em rgb(116, 114, 113),
+        /*ombre interne*/
+        0 0 1em rgb(57, 56, 56);
+    /*ombre externe*/
+    text-align: center;
+}
+
+.feels {
+    margin-top: 0px;
+    font-size: 0.75em;
+    font-style: italic;
+}
+
+#lon {
+    width: 70px;
+    height: 15px;
+    border-radius: 5px;
+    text-align: center;
+
+    padding: 10px;
+    border: 1px solid #454343;
+
+    box-shadow: inset 0 0 0.6em rgb(116, 114, 113),
+        /*ombre interne*/
+        0 0 1em rgb(57, 56, 56);
+    /*ombre externe*/
+}
+
+#lat {
+    width: 70px;
+    height: 15px;
+    border-radius: 5px;
+    text-align: center;
+
+    padding: 10px;
+    border: 1px solid #454343;
+
+    box-shadow: inset 0 0 0.6em rgb(116, 114, 113),
+        /*ombre interne*/
+        0 0 1em rgb(57, 56, 56);
+    /*ombre externe*/
+}
+
+form {
+    display: flex;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+#bouton {
+    width: 50px;
+    border: 1px solid #454343;
+    border-radius: 5px;
+    box-shadow: inset 0 0 1.8em rgb(116, 114, 113),
+        /*ombre interne*/
+        0 0 1em rgb(39, 38, 38);
+    /*ombre externe*/
+    font-weight: bold;
+}
+
+#bouton:hover {
+    background-color: #9da4a7;
+}
+
+.ecran .temp {
+    font-size: 80px;
+    font-weight: bold;
+    color: #272626;
+    margin: 0px;
+}
+
+.ecran .celcius sup {
+    font-size: 0.6em;
+    vertical-align: super;
+}
+
+.ecran .ville {
+    margin: 0;
+}
+
+.ecran .description {
+    margin: 0;
+}
+
+/* .ecran img {
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    background-color: #848484;
+} */
