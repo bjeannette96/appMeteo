@@ -16,8 +16,17 @@
         <h5>avec OpenWeather</h5>
     </div>
 
-    <div class="ecran">
-        <!-- <span class="info"> conteneur de texte  </span> -->
+    <div id="ecranApp" class="ecran">
+        <!-- les infos meteo s'affiche ici  </span> -->
+        <script>
+            var d = new Date();
+            var dateTab = ["Bonne nuit 🌙", "Bonjour ☀️", "Bonsoir 🌆"];
+            var heure = d.getHours();
+            var ShowOnSreen = document.getElementById("ecranApp");
+            if ((heure >= 22) && (heure <= 4)) { ShowOnSreen.textContent = dateTab[0] }
+            else if ((heure >= 5) && (heure <= 12)) { ShowOnSreen.textContent = dateTab[1] }
+            else if ((heure >= 13) && (heure <= 21)) { ShowOnSreen.textContent = dateTab[2] };
+        </script>
 
     </div>
 
@@ -26,6 +35,8 @@
         <input type="text" id="lon" name="longitude" placeholder="Longitude">
         <button type="submit" id="bouton">OK</button>
     </form>
+
+    <div id="weatherResult" class="result"></div>
 
     <script src="meteojs.js"></script>
 
