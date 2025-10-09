@@ -7,13 +7,29 @@ const latitude = document.getElementById("lat");
 const form = document.getElementById("form");
 const ecran = document.querySelector(".ecran");
 
+//ecran.textContent = ("ha ha");
+
+function isValidGeoCoord(lat, lon) {
+    // Vérifie que lat/lon sont des numbers et lat € [-90;90]  lon € [-180;180]
+    if (isNaN(lat) || isNaN(lon)) return false;
+    if (lat < -90 || lat > 90) return false;
+    if (lon < -180 || lon > 180) return false;
+    return true;
+}
+
 //récupération des données dès qu'on clique sur le bouton
 form.addEventListener("submit", (valeur) => {
     valeur.preventDefault();
 
-    //supprime les espaces des deux extrémités du input
-    const valeurlon = longitude.value.trim;
-    const valeurlat = latitude.value.trim;
+    /*supprime les espaces des deux extrémités du input avec .trim() 
+    et remplace les ',' par '.' avec replace()*/
+    const valeurlon = longitude.value.trim().replace(',', '.');
+    const valeurlat = latitude.value.trim().replace(',', '.');
+
+    if (!isValidGeoCoord(valeurlat, valeurlon)) {
+        ecran.innerHTML = '<p style="color:red;">Coordonnées invalides! <br> La latitude doit être entre -90 et 90, la longitude entre -180 et 180.</br></p>';
+        return;
+    }
 
     fetch("https://api.openweathermap.org/data/2.5/weather?lat=" + valeurlat + "&lon=" + valeurlon + "&appid=" + apiKey + "&lang=fr&units=metric")
 
@@ -49,6 +65,12 @@ form.addEventListener("submit", (valeur) => {
         });
 });
 
+
+
+
+// verifier si lat et lon :
+// typeof !== 'string' ; lat est [-90;90] et lon [-180;180]
+// enlever les espaces et remplacer ',' par '.'
 
 
 
